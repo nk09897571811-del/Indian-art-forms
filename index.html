@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Art Forms</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-palette"></i> Indian Art Forms
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#art-forms">Art Forms</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Discover the Soul of India</h1>
+            <p class="fade-in">A celebration of rich traditions, intricate designs, and vibrant heritage passed down through generations.</p>
+            <a href="#art-forms" class="btn fade-in">Explore Art Forms</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container fade-in-scroll">
+            <h2 class="section-title">About Indian Art</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Indian art is as diverse and vibrant as the country itself. Spanning thousands of years, these traditional art forms have been an integral part of the subcontinent's cultural fabric. From the intricate geometrical patterns of Warli to the rich, gold-foil adornments of Tanjore paintings, every region offers a unique storytelling medium. These arts not only depict mythology and nature but also celebrate the everyday lives of the people.</p>
+                    <p>Experience the mesmerizing aesthetic of our rich heritage and explore the timeless creativity of Indian artisans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Art Forms Section -->
+    <section id="art-forms" class="art-forms">
+        <div class="container">
+            <h2 class="section-title fade-in-scroll">Traditional Art Forms</h2>
+            <div class="cards-grid">
+                
+                <!-- Card 1 -->
+                <div class="card fade-in-scroll">
+                    <div class="card-img">
+                        <img src="images/madhubani.png" alt="Madhubani Painting">
+                    </div>
+                    <div class="card-content">
+                        <h3>Madhubani Painting</h3>
+                        <p>Originating from Bihar, characterized by eye-catching geometrical patterns and vibrant colors.</p>
+                        <button class="read-more-btn" data-art="madhubani">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card fade-in-scroll">
+                    <div class="card-img">
+                        <img src="images/warli.png" alt="Warli Art">
+                    </div>
+                    <div class="card-content">
+                        <h3>Warli Art</h3>
+                        <p>A tribal art mostly created by Adivasis from the North Sahyadri Range, depicting social life.</p>
+                        <button class="read-more-btn" data-art="warli">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card fade-in-scroll">
+                    <div class="card-img">
+                        <img src="images/tanjore.png" alt="Tanjore Painting">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tanjore Painting</h3>
+                        <p>Classical South Indian painting style, noted for its elegance, rich colors, and gold foil work.</p>
+                        <button class="read-more-btn" data-art="tanjore">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card fade-in-scroll">
+                    <div class="card-img">
+                        <img src="images/kathakali.png" alt="Kathakali">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kathakali</h3>
+                        <p>A major form of classical Indian dance from Kerala, distinguished by elaborated makeup and costumes.</p>
+                        <button class="read-more-btn" data-art="kathakali">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card fade-in-scroll">
+                    <div class="card-img">
+                        <img src="images/pattachitra.png" alt="Pattachitra">
+                    </div>
+                    <div class="card-content">
+                        <h3>Pattachitra</h3>
+                        <p>Traditional cloth-based scroll painting from Odisha, known for its intricate details and mythological narratives.</p>
+                        <button class="read-more-btn" data-art="pattachitra">Read More</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title fade-in-scroll">Art Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/madhubani.png" alt="Gallery Madhubani" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/warli.png" alt="Gallery Warli" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/tanjore.png" alt="Gallery Tanjore" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/kathakali.png" alt="Gallery Kathakali" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/pattachitra.png" alt="Gallery Pattachitra" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item fade-in-scroll">
+                    <img src="images/hero_bg.png" alt="Heritage Landscape" class="gallery-img">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container fade-in-scroll">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <p>Have questions about Indian art forms or want to collaborate? Send us a message!</p>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <div class="error-msg" id="name-error">Name is required</div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <div class="error-msg" id="email-error">Please enter a valid email</div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <div class="error-msg" id="message-error">Message cannot be empty</div>
+                    </div>
+                    <button type="submit" class="btn submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Indian Art Forms. Crafted with <i class="fa-solid fa-heart" style="color:#FF9933"></i> by Antigravity.</p>
+        </div>
+    </footer>
+
+    <!-- Art Modal -->
+    <div id="art-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Art Title</h2>
+            <p id="modal-desc">Art description goes here.</p>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
